@@ -33,27 +33,27 @@ Total: **333,159** lines of code across **1587** files in the top 5 languages.
 ## Release
 
 - **Latest**: `captcha-v0.1.0` (2026-11-22)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 4,080 · **Forks**: 422 · **Open issues**: 64 · **Contributors**: 33
+- **Stars**: 4,082 · **Forks**: 423 · **Open issues**: 64 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 190 · **Open PRs**: 10 · **Closed issues**: 51 · **Open issues**: 13 · **Commits**: 1319
+- **Releases**: 60 · **Merged PRs**: 190 · **Open PRs**: 13 · **Closed issues**: 51 · **Open issues**: 13 · **Commits**: 1320
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 10 | 37 | 8 | 4 | 3 | 261 |
-| last60d | 2026-10-01 | 25 | 140 | 10 | 12 | 5 | 777 |
-| 90d | 2026-09-01 | 30 | 162 | 10 | 14 | 5 | 904 |
-| last180d | 2026-06-03 | 32 | 170 | 10 | 41 | 6 | 932 |
-| 360d | 2025-12-05 | 60 | 190 | 10 | 51 | 13 | 1154 |
-| last720d | 2024-12-10 | 60 | 190 | 10 | 51 | 13 | 1319 |
+| 30d | 2026-11-01 | 10 | 34 | 11 | 4 | 3 | 262 |
+| last60d | 2026-10-02 | 25 | 140 | 13 | 12 | 5 | 778 |
+| 90d | 2026-09-02 | 30 | 162 | 13 | 14 | 5 | 905 |
+| last180d | 2026-06-04 | 32 | 170 | 13 | 41 | 6 | 933 |
+| 360d | 2025-12-06 | 60 | 190 | 13 | 51 | 13 | 1155 |
+| last720d | 2024-12-11 | 60 | 190 | 13 | 51 | 13 | 1320 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for mercury-agent lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:53:47Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:47:08Z._
