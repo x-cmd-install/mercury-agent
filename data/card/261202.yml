@@ -1,0 +1,206 @@
+about:
+  description: "Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access. Runs 24/7 from CLI, Telegram or More."
+  license: MIT
+  homepage: https://mercuryagent.sh/
+  head: 65b0d20
+  archived: false
+  latestVersion: "captcha-v0.1.0"
+  latestRelease: "captcha-v0.1.0"
+  latestPrerelease: "mercury-dev-latest"
+  collectedAt: 2026-12-02T23:21:08Z
+timeline:
+  created: 2026-04-20
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-22
+  lastRelease: 2026-11-22
+  lastPrerelease: 2026-11-02
+popularity:
+  star: 4094
+  watcher: 18
+  fork: 427
+  release: 60
+  contributor: 34
+  pullRequest: 265
+  issue: 65
+language:
+  TypeScript: 10131213
+  Kotlin: 1614330
+  Swift: 1483503
+  Rust: 563442
+  MDX: 471307
+  JavaScript: 208750
+  CSS: 173059
+  Python: 114588
+  HTML: 57415
+  Shell: 52658
+  PowerShell: 20346
+  Standard ML: 796
+totalBytes: 14891407
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 10
+    mergedPR: 35
+    openPR: 11
+    closedIssue: 4
+    openIssue: 4
+    commit: 275
+  last60d:
+    since: 2026-10-03
+    release: 25
+    mergedPR: 144
+    openPR: 13
+    closedIssue: 12
+    openIssue: 6
+    commit: 791
+  last90d:
+    since: 2026-09-03
+    release: 30
+    mergedPR: 167
+    openPR: 13
+    closedIssue: 14
+    openIssue: 6
+    commit: 918
+  last180d:
+    since: 2026-06-05
+    release: 32
+    mergedPR: 175
+    openPR: 13
+    closedIssue: 41
+    openIssue: 7
+    commit: 946
+  last360d:
+    since: 2025-12-07
+    release: 60
+    mergedPR: 195
+    openPR: 13
+    closedIssue: 51
+    openIssue: 14
+    commit: 1168
+  last720d:
+    since: 2024-12-12
+    release: 60
+    mergedPR: 195
+    openPR: 13
+    closedIssue: 51
+    openIssue: 14
+    commit: 1340
+total:
+  release: 60
+  mergedPR: 195
+  openPR: 13
+  closedIssue: 51
+  openIssue: 14
+  commit: 1340
+---
+path: /home/runner/.x-repo/github.com/cosmicstack-labs/mercury-agent
+collectedAt: 2026-12-02T23:21:18Z
+loc:
+  TypeScript:
+    code: 144904
+    comments: 17027
+    blanks: 15896
+    files: 1037
+  Json:
+    code: 51641
+    comments: 0
+    blanks: 0
+    files: 35
+  Tsx:
+    code: 41250
+    comments: 2309
+    blanks: 3006
+    files: 220
+  Kotlin:
+    code: 29006
+    comments: 3540
+    blanks: 3135
+    files: 160
+  Swift:
+    code: 28163
+    comments: 2987
+    blanks: 3317
+    files: 155
+  JavaScript:
+    code: 12427
+    comments: 1524
+    blanks: 400
+    files: 317
+  Rust:
+    code: 10450
+    comments: 250
+    blanks: 869
+    files: 41
+  Html:
+    code: 6882
+    comments: 27
+    blanks: 582
+    files: 107
+  Yaml:
+    code: 3175
+    comments: 7
+    blanks: 883
+    files: 4
+  Css:
+    code: 2957
+    comments: 203
+    blanks: 269
+    files: 16
+  Python:
+    code: 2179
+    comments: 116
+    blanks: 208
+    files: 5
+  Sh:
+    code: 1372
+    comments: 543
+    blanks: 274
+    files: 16
+  Xml:
+    code: 673
+    comments: 32
+    blanks: 5
+    files: 23
+  PowerShell:
+    code: 607
+    comments: 140
+    blanks: 86
+    files: 6
+  Svg:
+    code: 557
+    comments: 50
+    blanks: 58
+    files: 22
+  Toml:
+    code: 211
+    comments: 27
+    blanks: 23
+    files: 7
+  Batch:
+    code: 73
+    comments: 0
+    blanks: 21
+    files: 1
+  Prolog:
+    code: 17
+    comments: 0
+    blanks: 0
+    files: 3
+  Markdown:
+    code: 0
+    comments: 9205
+    blanks: 3447
+    files: 73
+  Text:
+    code: 0
+    comments: 1246
+    blanks: 789
+    files: 5
+total:
+  code: 337028
+  comments: 39951
+  blanks: 33325
+  files: 2253
+---
+
+---
