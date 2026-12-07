@@ -33,27 +33,27 @@ Total: **339,436** lines of code across **1619** files in the top 5 languages.
 ## Release
 
 - **Latest**: `captcha-v0.1.0` (2026-11-22)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-07
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 4,102 · **Forks**: 428 · **Open issues**: 65 · **Contributors**: 34
+- **Stars**: 4,102 · **Forks**: 429 · **Open issues**: 65 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 195 · **Open PRs**: 13 · **Closed issues**: 51 · **Open issues**: 14 · **Commits**: 1369
+- **Releases**: 60 · **Merged PRs**: 195 · **Open PRs**: 14 · **Closed issues**: 51 · **Open issues**: 14 · **Commits**: 1371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 18 | 7 | 1 | 3 | 0 |
-| last60d | 2026-10-07 | 25 | 144 | 13 | 12 | 6 | 0 |
-| 90d | 2026-09-07 | 30 | 167 | 13 | 14 | 6 | 0 |
-| last180d | 2026-06-09 | 32 | 175 | 13 | 41 | 7 | 0 |
-| 360d | 2025-12-11 | 60 | 195 | 13 | 51 | 14 | 0 |
-| last720d | 2024-12-16 | 60 | 195 | 13 | 51 | 14 | 1369 |
+| 30d | 2026-11-07 | 6 | 17 | 8 | 1 | 3 | 209 |
+| last60d | 2026-10-08 | 24 | 143 | 14 | 12 | 6 | 699 |
+| 90d | 2026-09-08 | 30 | 166 | 14 | 14 | 6 | 932 |
+| last180d | 2026-06-10 | 32 | 175 | 14 | 41 | 7 | 974 |
+| 360d | 2025-12-12 | 60 | 195 | 14 | 51 | 14 | 1196 |
+| last720d | 2024-12-17 | 60 | 195 | 14 | 51 | 14 | 1371 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for mercury-agent lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:50:25Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T08:35:45Z._
