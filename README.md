@@ -33,7 +33,7 @@ Total: **340,420** lines of code across **1622** files in the top 5 languages.
 ## Release
 
 - **Latest**: `captcha-v0.1.0` (2026-11-22)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 26
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **340,420** lines of code across **1622** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 196 · **Open PRs**: 17 · **Closed issues**: 51 · **Open issues**: 15 · **Commits**: 1400
+- **Releases**: 60 · **Merged PRs**: 196 · **Open PRs**: 19 · **Closed issues**: 51 · **Open issues**: 15 · **Commits**: 1402
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 6 | 15 | 8 | 1 | 4 | 235 |
-| last60d | 2026-10-11 | 24 | 111 | 17 | 11 | 7 | 725 |
-| 90d | 2026-09-11 | 27 | 165 | 17 | 14 | 7 | 958 |
-| last180d | 2026-06-13 | 32 | 176 | 17 | 41 | 8 | 1000 |
-| 360d | 2025-12-15 | 60 | 196 | 17 | 51 | 15 | 1222 |
-| last720d | 2024-12-20 | 60 | 196 | 17 | 51 | 15 | 1400 |
+| 30d | 2026-11-11 | 6 | 14 | 10 | 1 | 4 | 237 |
+| last60d | 2026-10-12 | 22 | 103 | 19 | 11 | 7 | 727 |
+| 90d | 2026-09-12 | 27 | 165 | 19 | 14 | 7 | 960 |
+| last180d | 2026-06-14 | 32 | 176 | 19 | 41 | 8 | 1002 |
+| 360d | 2025-12-16 | 60 | 196 | 19 | 51 | 15 | 1224 |
+| last720d | 2024-12-21 | 60 | 196 | 19 | 51 | 15 | 1402 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for mercury-agent lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:05:36Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:38:12Z._
