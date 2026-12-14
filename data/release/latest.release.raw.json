@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 691,
       "digest": "sha256:37a4bd734b2de5a54a3a4dd15cfb8da88096f850a545cec8586d38ed057ed843",
-      "download_count": 285,
+      "download_count": 298,
       "created_at": "2026-11-22T14:20:26Z",
       "updated_at": "2026-11-22T14:20:26Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.5/checksums.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 116111536,
       "digest": "sha256:d3d4f95d964ca9b3016932baf2efdfb3f09745ee1767322e45e0de1e2e338788",
-      "download_count": 71,
+      "download_count": 74,
       "created_at": "2026-11-22T14:20:26Z",
       "updated_at": "2026-11-22T14:20:38Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.5/mercury-linux-x64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 122271744,
       "digest": "sha256:48f7fcfe5fe7c25ed1427cce177ba80970a034b125063233d847f81e78079c8a",
-      "download_count": 81,
+      "download_count": 82,
       "created_at": "2026-11-22T14:20:36Z",
       "updated_at": "2026-11-22T14:20:40Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.5/mercury-win-x64.exe"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 84474360,
       "digest": "sha256:c726232d004bf198f2e401f9ad0adc8709551d7995530e3347b020d5a3d1d134",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-11-22T14:27:16Z",
       "updated_at": "2026-11-22T14:27:19Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.5/Mercury_1.5.5_amd64.AppImage"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 5919406,
       "digest": "sha256:202e6e1a792b040a18f243535a8faf547b0d6960533f323a44bde50865a65a79",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-22T14:27:13Z",
       "updated_at": "2026-11-22T14:27:13Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.5/Mercury_1.5.5_amd64.deb"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 4422182,
       "digest": "sha256:4307b9a2dbeab91981f8b594cc659a14a1cd353926ec38352494263a54af2bb0",
-      "download_count": 135,
+      "download_count": 138,
       "created_at": "2026-11-22T14:28:18Z",
       "updated_at": "2026-11-22T14:28:18Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.5/Mercury_1.5.5_x64-setup.exe"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 1384119,
       "digest": "sha256:67d073559bcad570453afadc1d6d60d919f4206b83d7185cb87be3ae756a7aba",
-      "download_count": 203,
+      "download_count": 205,
       "created_at": "2026-11-22T14:20:38Z",
       "updated_at": "2026-11-22T14:20:39Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.5/web.tar.gz"
