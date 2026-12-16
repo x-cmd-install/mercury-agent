@@ -14,12 +14,12 @@ x install mercury-agent
 
 ## Code insight
 
-Total: **340,420** lines of code across **1622** files in the top 5 languages.
+Total: **341,019** lines of code across **1625** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 147,090 | 17,404 | 16,112 | 1046 |
-| Json | 52,147 | 0 | 0 | 35 |
+| TypeScript | 147,469 | 17,412 | 16,154 | 1049 |
+| Json | 52,180 | 0 | 0 | 35 |
 | Tsx | 41,338 | 2,317 | 3,011 | 221 |
 | Kotlin | 29,190 | 3,582 | 3,151 | 161 |
 | Swift | 28,600 | 3,029 | 3,373 | 159 |
@@ -33,27 +33,27 @@ Total: **340,420** lines of code across **1622** files in the top 5 languages.
 ## Release
 
 - **Latest**: `captcha-v0.1.0` (2026-11-22)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 4,150 · **Forks**: 430 · **Open issues**: 66 · **Contributors**: 34
+- **Stars**: 4,251 · **Forks**: 438 · **Open issues**: 66 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 196 · **Open PRs**: 27 · **Closed issues**: 51 · **Open issues**: 15 · **Commits**: 1407
+- **Releases**: 60 · **Merged PRs**: 200 · **Open PRs**: 23 · **Closed issues**: 51 · **Open issues**: 15 · **Commits**: 1432
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 11 | 18 | 1 | 4 | 132 |
-| last60d | 2026-10-16 | 16 | 92 | 27 | 9 | 7 | 675 |
-| 90d | 2026-09-16 | 25 | 160 | 27 | 12 | 7 | 908 |
-| last180d | 2026-06-18 | 32 | 175 | 27 | 34 | 8 | 1003 |
-| 360d | 2025-12-20 | 60 | 196 | 27 | 51 | 15 | 1229 |
-| last720d | 2024-12-25 | 60 | 196 | 27 | 51 | 15 | 1407 |
+| 30d | 2026-11-16 | 4 | 15 | 14 | 1 | 4 | 151 |
+| last60d | 2026-10-17 | 16 | 95 | 22 | 8 | 7 | 694 |
+| 90d | 2026-09-17 | 25 | 162 | 23 | 12 | 7 | 927 |
+| last180d | 2026-06-19 | 31 | 179 | 23 | 34 | 8 | 1022 |
+| 360d | 2025-12-21 | 60 | 200 | 23 | 51 | 15 | 1248 |
+| last720d | 2024-12-26 | 60 | 200 | 23 | 51 | 15 | 1432 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for mercury-agent lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:44:58Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:56:50Z._
