@@ -33,27 +33,27 @@ Total: **345,548** lines of code across **1635** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.5.7` (2026-12-24)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 4,382 · **Forks**: 457 · **Open issues**: 72 · **Contributors**: 38
+- **Stars**: 4,392 · **Forks**: 458 · **Open issues**: 72 · **Contributors**: 38
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 228 · **Open PRs**: 25 · **Closed issues**: 56 · **Open issues**: 16 · **Commits**: 1533
+- **Releases**: 61 · **Merged PRs**: 228 · **Open PRs**: 27 · **Closed issues**: 56 · **Open issues**: 16 · **Commits**: 1535
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 38 | 20 | 3 | 5 | 140 |
-| last60d | 2026-10-29 | 12 | 79 | 24 | 9 | 6 | 462 |
-| 90d | 2026-09-29 | 26 | 183 | 25 | 17 | 8 | 949 |
-| last180d | 2026-07-01 | 32 | 207 | 25 | 36 | 8 | 1090 |
-| 360d | 2026-01-02 | 61 | 228 | 25 | 56 | 16 | 1322 |
-| last720d | 2025-01-07 | 61 | 228 | 25 | 56 | 16 | 1533 |
+| 30d | 2026-11-29 | 1 | 38 | 22 | 3 | 5 | 142 |
+| last60d | 2026-10-30 | 12 | 75 | 26 | 9 | 6 | 464 |
+| 90d | 2026-09-30 | 26 | 181 | 27 | 17 | 8 | 951 |
+| last180d | 2026-07-02 | 32 | 207 | 27 | 36 | 8 | 1092 |
+| 360d | 2026-01-03 | 61 | 228 | 27 | 56 | 16 | 1324 |
+| last720d | 2025-01-08 | 61 | 228 | 27 | 56 | 16 | 1535 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for mercury-agent lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:56:59Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:24:22Z._
