@@ -14,13 +14,13 @@ x install mercury-agent
 
 ## Code insight
 
-Total: **346,309** lines of code across **1637** files in the top 5 languages.
+Total: **350,109** lines of code across **1659** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 149,128 | 17,679 | 16,393 | 1060 |
-| Json | 52,573 | 0 | 0 | 35 |
-| Tsx | 41,425 | 2,323 | 3,021 | 222 |
+| TypeScript | 153,344 | 18,290 | 16,880 | 1082 |
+| Json | 51,905 | 0 | 0 | 35 |
+| Tsx | 41,471 | 2,328 | 3,023 | 222 |
 | Kotlin | 29,190 | 3,582 | 3,151 | 161 |
 | Swift | 28,600 | 3,029 | 3,373 | 159 |
 
@@ -32,59 +32,59 @@ Total: **346,309** lines of code across **1637** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.5.7` (2026-12-24)
-- **Last commit**: 2026-12-30
+- **Latest**: `v1.5.8` (2026-12-30)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 4,396 · **Forks**: 460 · **Open issues**: 73 · **Contributors**: 38
+- **Stars**: 4,406 · **Forks**: 462 · **Open issues**: 73 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 231 · **Open PRs**: 27 · **Closed issues**: 57 · **Open issues**: 16 · **Commits**: 1545
+- **Releases**: 62 · **Merged PRs**: 238 · **Open PRs**: 27 · **Closed issues**: 57 · **Open issues**: 16 · **Commits**: 1579
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 41 | 22 | 4 | 5 | 149 |
-| last60d | 2026-10-31 | 11 | 78 | 26 | 10 | 6 | 471 |
-| 90d | 2026-10-01 | 26 | 181 | 27 | 18 | 8 | 958 |
-| last180d | 2026-07-03 | 32 | 210 | 27 | 37 | 8 | 1099 |
-| 360d | 2026-01-04 | 61 | 231 | 27 | 57 | 16 | 1331 |
-| last720d | 2025-01-09 | 61 | 231 | 27 | 57 | 16 | 1545 |
+| 30d | 2026-12-01 | 2 | 47 | 22 | 4 | 5 | 174 |
+| last60d | 2026-11-01 | 12 | 83 | 26 | 10 | 6 | 501 |
+| 90d | 2026-10-02 | 27 | 189 | 27 | 18 | 8 | 988 |
+| last180d | 2026-07-04 | 33 | 217 | 27 | 37 | 8 | 1129 |
+| 360d | 2026-01-05 | 62 | 238 | 27 | 57 | 16 | 1361 |
+| last720d | 2025-01-10 | 62 | 238 | 27 | 57 | 16 | 1579 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/checksums.txt) | 691 B | `other` |
-| [latest.json](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/latest.json) | 6.6 KiB | `other` |
-| [Mercury-1.5.7-1.x86_64.rpm](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury-1.5.7-1.x86_64.rpm) | 5.7 MiB | `runtime/rpm/x86_64` |
-| [Mercury-1.5.7-1.x86_64.rpm.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury-1.5.7-1.x86_64.rpm.sig) | 436 B | `other` |
-| [mercury-linux-arm64](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/mercury-linux-arm64) | 120.2 MiB | `native/linux/arm64` |
-| [mercury-linux-x64](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/mercury-linux-x64) | 120.1 MiB | `other` |
-| [mercury-linux-x64-baseline](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/mercury-linux-x64-baseline) | 120.1 MiB | `other` |
-| [mercury-macos-arm64](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/mercury-macos-arm64) | 101.2 MiB | `native/darwin/arm64` |
-| [mercury-macos-x64](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/mercury-macos-x64) | 109.7 MiB | `native/darwin/x64` |
-| [mercury-win-x64-baseline.exe](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/mercury-win-x64-baseline.exe) | 126.0 MiB | `other` |
-| [mercury-win-x64.exe](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/mercury-win-x64.exe) | 126.0 MiB | `other` |
-| [Mercury_1.5.7_aarch64.dmg](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_aarch64.dmg) | 5.2 MiB | `other` |
-| [Mercury_1.5.7_amd64.AppImage](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_amd64.AppImage) | 80.6 MiB | `other` |
-| [Mercury_1.5.7_amd64.AppImage.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_amd64.AppImage.sig) | 436 B | `other` |
-| [Mercury_1.5.7_amd64.deb](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_amd64.deb) | 5.6 MiB | `runtime/deb/amd64` |
-| [Mercury_1.5.7_amd64.deb.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_amd64.deb.sig) | 432 B | `other` |
-| [Mercury_1.5.7_x64-setup.exe](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_x64-setup.exe) | 4.2 MiB | `other` |
-| [Mercury_1.5.7_x64-setup.exe.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_x64-setup.exe.sig) | 436 B | `other` |
-| [Mercury_1.5.7_x64.dmg](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_x64.dmg) | 5.5 MiB | `other` |
-| [Mercury_1.5.7_x64_en-US.msi](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_x64_en-US.msi) | 5.2 MiB | `other` |
-| [Mercury_1.5.7_x64_en-US.msi.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_1.5.7_x64_en-US.msi.sig) | 436 B | `other` |
-| [Mercury_aarch64.app.tar.gz](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_aarch64.app.tar.gz) | 5.1 MiB | `native/linux/arm64` |
-| [Mercury_aarch64.app.tar.gz.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_aarch64.app.tar.gz.sig) | 424 B | `other` |
-| [Mercury_x64.app.tar.gz](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_x64.app.tar.gz) | 5.3 MiB | `native/unknown` |
-| [Mercury_x64.app.tar.gz.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/Mercury_x64.app.tar.gz.sig) | 424 B | `other` |
-| [web.tar.gz](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.7/web.tar.gz) | 1.3 MiB | `native/unknown` |
+| [checksums.txt](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/checksums.txt) | 691 B | `other` |
+| [latest.json](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/latest.json) | 6.6 KiB | `other` |
+| [Mercury-1.5.8-1.x86_64.rpm](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury-1.5.8-1.x86_64.rpm) | 5.6 MiB | `runtime/rpm/x86_64` |
+| [Mercury-1.5.8-1.x86_64.rpm.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury-1.5.8-1.x86_64.rpm.sig) | 436 B | `other` |
+| [mercury-linux-arm64](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-linux-arm64) | 120.9 MiB | `native/linux/arm64` |
+| [mercury-linux-x64](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-linux-x64) | 120.8 MiB | `other` |
+| [mercury-linux-x64-baseline](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-linux-x64-baseline) | 120.8 MiB | `other` |
+| [mercury-macos-arm64](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-macos-arm64) | 101.9 MiB | `native/darwin/arm64` |
+| [mercury-macos-x64](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-macos-x64) | 110.3 MiB | `native/darwin/x64` |
+| [mercury-win-x64-baseline.exe](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-win-x64-baseline.exe) | 126.7 MiB | `other` |
+| [mercury-win-x64.exe](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-win-x64.exe) | 126.7 MiB | `other` |
+| [Mercury_1.5.8_aarch64.dmg](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_aarch64.dmg) | 5.2 MiB | `other` |
+| [Mercury_1.5.8_amd64.AppImage](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_amd64.AppImage) | 80.6 MiB | `other` |
+| [Mercury_1.5.8_amd64.AppImage.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_amd64.AppImage.sig) | 436 B | `other` |
+| [Mercury_1.5.8_amd64.deb](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_amd64.deb) | 5.6 MiB | `runtime/deb/amd64` |
+| [Mercury_1.5.8_amd64.deb.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_amd64.deb.sig) | 432 B | `other` |
+| [Mercury_1.5.8_x64-setup.exe](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_x64-setup.exe) | 4.2 MiB | `other` |
+| [Mercury_1.5.8_x64-setup.exe.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_x64-setup.exe.sig) | 436 B | `other` |
+| [Mercury_1.5.8_x64.dmg](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_x64.dmg) | 5.5 MiB | `other` |
+| [Mercury_1.5.8_x64_en-US.msi](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_x64_en-US.msi) | 5.1 MiB | `other` |
+| [Mercury_1.5.8_x64_en-US.msi.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_x64_en-US.msi.sig) | 436 B | `other` |
+| [Mercury_aarch64.app.tar.gz](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_aarch64.app.tar.gz) | 5.1 MiB | `native/linux/arm64` |
+| [Mercury_aarch64.app.tar.gz.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_aarch64.app.tar.gz.sig) | 424 B | `other` |
+| [Mercury_x64.app.tar.gz](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_x64.app.tar.gz) | 5.3 MiB | `native/unknown` |
+| [Mercury_x64.app.tar.gz.sig](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_x64.app.tar.gz.sig) | 424 B | `other` |
+| [web.tar.gz](https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/web.tar.gz) | 1.3 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -95,4 +95,4 @@ Install metadata for mercury-agent lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:49:42Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:50:29Z._
