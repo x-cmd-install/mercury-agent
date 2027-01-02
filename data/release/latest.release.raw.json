@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 691,
       "digest": "sha256:202aa34033e6c0d0da4f79ff723e995f42f9f8e90592b8288fba9319af5c3dd5",
-      "download_count": 44,
+      "download_count": 78,
       "created_at": "2026-12-30T10:23:21Z",
       "updated_at": "2026-12-30T10:23:22Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5900936,
       "digest": "sha256:bcd70e553bb4a22687163e6c88e116cbd2f175d2c20d28fd825f6dbe93128216",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-30T10:32:29Z",
       "updated_at": "2026-12-30T10:32:39Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury-1.5.8-1.x86_64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 126733304,
       "digest": "sha256:9b8581dba548a552ae8b689527620ebf8e192a039173b8752d5edf85fd3fb34b",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-30T10:23:21Z",
       "updated_at": "2026-12-30T10:24:23Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-linux-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 126654640,
       "digest": "sha256:6a6d6915cbe2d131fc01c2e039f35fba2c7e12f09c0783beda751b8e5bb73762",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-30T10:23:21Z",
       "updated_at": "2026-12-30T10:24:08Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-linux-x64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 126654640,
       "digest": "sha256:d435c2ee4e194c7cf1250c1a6ca8b8d3475162d52dfb87c5627df16072e0ae42",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-30T10:23:21Z",
       "updated_at": "2026-12-30T10:24:30Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-linux-x64-baseline"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 106827746,
       "digest": "sha256:168f1c736331c21023c3a8c5c740b2a8e02d1d3df6919f6e35418fe2f871749e",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-30T10:23:21Z",
       "updated_at": "2026-12-30T10:24:04Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-macos-arm64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 132805120,
       "digest": "sha256:93346497c0b19a744ecbc4eb465c5683ba51ff5c5db219561ad0ee3fc58efc7a",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-30T10:23:37Z",
       "updated_at": "2026-12-30T10:24:15Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-win-x64-baseline.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 132805120,
       "digest": "sha256:1eec7d2a056c60b3307e2c20808af83437b560277165b715a2f01e4822004b65",
-      "download_count": 25,
+      "download_count": 52,
       "created_at": "2026-12-30T10:24:05Z",
       "updated_at": "2026-12-30T10:24:33Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/mercury-win-x64.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 5485357,
       "digest": "sha256:8b7dcc388edd319e5f302ed1c36541420252297195bd7ad778d45e3f9c42db84",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-30T10:41:14Z",
       "updated_at": "2026-12-30T10:41:17Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_aarch64.dmg"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 84474360,
       "digest": "sha256:77d32850f9070cb3bed74aa6635bc6572549d9e87db922930fc0141916f0ef29",
-      "download_count": 14,
+      "download_count": 21,
       "created_at": "2026-12-30T10:32:40Z",
       "updated_at": "2026-12-30T10:32:43Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_amd64.AppImage"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 5869062,
       "digest": "sha256:28f432c556ba78c794cef6238efaf6187d8ee3f131d85b9e5087d8a56b77f8b3",
-      "download_count": 11,
+      "download_count": 15,
       "created_at": "2026-12-30T10:32:19Z",
       "updated_at": "2026-12-30T10:32:28Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_amd64.deb"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 4420041,
       "digest": "sha256:9810e9e49e7e3f778955f5a2f145c7698459567bde4da8cd7c75ab8c35f557a9",
-      "download_count": 50,
+      "download_count": 63,
       "created_at": "2026-12-30T10:31:38Z",
       "updated_at": "2026-12-30T10:31:39Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_x64-setup.exe"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 5735815,
       "digest": "sha256:b468dce02874375aba54942f085fb9ee2d2e9129318fe37d5b739056338e9e57",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-30T10:40:53Z",
       "updated_at": "2026-12-30T10:40:55Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_1.5.8_x64.dmg"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 5313696,
       "digest": "sha256:04178fd8360947f15d1aa409843d0b1724cc05775ce2af5fdabc3b1cba736ba6",
-      "download_count": 18,
+      "download_count": 22,
       "created_at": "2026-12-30T10:41:18Z",
       "updated_at": "2026-12-30T10:41:20Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/Mercury_aarch64.app.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 1384967,
       "digest": "sha256:9b250e6d8f81431ae9f1817fe77d89dcf963965f31a30caae2c5804b519782a9",
-      "download_count": 35,
+      "download_count": 67,
       "created_at": "2026-12-30T10:24:09Z",
       "updated_at": "2026-12-30T10:24:10Z",
       "browser_download_url": "https://github.com/cosmicstack-labs/mercury-agent/releases/download/v1.5.8/web.tar.gz"
